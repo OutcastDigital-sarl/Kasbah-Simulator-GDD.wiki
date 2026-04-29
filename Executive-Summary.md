@@ -1,4 +1,5 @@
-# Working Title: Kasbah Simulator
+**Working Title:** Kasbah Simulator
+
 **Genre:** First-Person Simulation / Management / Life Sim
 
 **Inspirations:** Schedule 1, Internet Café Simulator
