@@ -16,6 +16,7 @@ Welcome to the Kasbah Simulator Game Design wiki!
 
 **Summary:** The player takes ownership of a neglected Kasbah in a fictional Moroccan desert town and restores it into a renowned inn or hotel. Through management, customization, mini-games, and narrative choices, players build a respected tourist destination and expand it into a hospitality empire.
 
+------------------------------------------------------------
 
 Version 1.0 (April 2026)
 
