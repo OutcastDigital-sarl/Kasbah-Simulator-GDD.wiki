@@ -1,14 +1,21 @@
 # Gameplay Loop
 
 1. Inspect and restore damaged rooms.
-2. Furnish rooms with traditional or modern items.
-3. Manage bookings and guest expectations.
-4. Prepare meals, tea ceremonies, and services.
-5. Handle environmental challenges (heatwaves, sandstorms, water shortages).
-6. Earn reputation, money, and prestige within the community.
-7. Expand to new Kasbahs, inns, or desert camps.
 
-Rules:
+2. Furnish rooms with traditional or modern items.
+
+3. Manage bookings and guest expectations.
+
+4. Prepare meals, tea, and outside activities.
+
+5. Handle environmental challenges (heatwaves, sandstorms, water shortages).
+
+6. Earn reputation, money, and prestige within the community.
+
+7. Expand to new kasbahs and hotels.
+
+# Rules
+
 In Kasbah Simulator, players operate within a set of clear but flexible rules that balance realism, strategy, and player freedom. The player must maintain core hospitality standards, such as cleanliness, safety, and basic guest comfort, to remain operational, while managing resources like water, food, and staff energy. Ignoring environmental conditions (heatwaves, sandstorms, seasonal demand) or guest needs will result in negative reviews, reputation loss, and reduced income.
 At the same time, financial constraints, local regulations, and social relationships set boundaries, but do not force a single “correct” playstyle, while success is achieved by understanding and respecting these systems, making informed trade-offs, and adapting to the harsh yet rewarding desert environment rather than by following scripted solutions.
  
