@@ -1,4 +1,5 @@
-Gameplay Loop
+# Gameplay Loop
+
 1. Inspect and restore damaged rooms.
 2. Furnish rooms with traditional or modern items.
 3. Manage bookings and guest expectations.
