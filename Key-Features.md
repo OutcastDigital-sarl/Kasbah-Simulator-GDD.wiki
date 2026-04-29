@@ -10,7 +10,7 @@ The game offers a unique blend of hospitality management, customization gameplay
 
 * Combined with staff management, resource logistics, and a reputation (fictional online reviews) mechanic, the game delivers a rich, relaxing, yet meaningful simulation where every choice shapes the player’s establishment.
 
-### **Player Fantasy**
+# **Player Fantasy**
 
 1. Restore an old Kasbah into a renowned tourist destination.
 
