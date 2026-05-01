@@ -38,24 +38,70 @@ While success is achieved by understanding and respecting these rules, making in
 The game is built around interconnected systems that support immersive hospitality management and long-term progression.
 
 ## Player ENERGY System
-In place of a traditional Health Bar or Stamina Bar, the player has an Energy Bar used for both health and movement. The bar shrinks with usage and can be refilled by consuming food and drinks.
-The Player 
+In place of a traditional Health Bar or Stamina Bar, the player has an Energy Bar that serves as both health and movement. The bar shrinks with usage and can be refilled by sleeping and by consuming food and drinks. In addition, the closer the player gets to the map's limits, the stronger the desert effect becomes, until the player passes out from heatstroke during the day and freezes at night.
+
+When the player's energy bar reaches 0%, they pass out and respawn at the Hospital with 20% energy and no cash in their pockets.
+
+The player starts with a full 100% ENERGY bar.
+* Walking: -0.1% per step (-0.5% in the desert).
+* Running: -0.5% per step (-1% in the desert).
+* Not Sleeping: -5% every hour after 24 hours without sleep.
+
+Being physically hit will also lower the ENERGY bar:
+* Being slapped by an NPC: -5%
+* Hit by a bike or motorbike: -10%
+* Hit by a small vehicle: -40%
+* Hit by a large vehicle: -60%
+Hitting NPCs with a vehicle does not kill them, as the concept of death does not exist in the game. When hit, NPCs will fall or ragdolland stand up again.
+
+### Energy Restoration
+* Sleeping 8 hours: +100%
+* Eating Snacks: +10%
+* Drinking Coffee/Tea/Energy Drinks: +25%
+* Eating an actual meal: +50%
 
 ## Hotel Customization System
 A customization and building system allows players to repair, upgrade, and expand kasbahs using a modular approach, affecting room capacity, comfort, and amenities like swimming pools and hammams.
 
-Building Types
-1. Small starter Kasbah.
-2. Small Inn.
-3. Bungalow motel
-4. Bivouac desert camp
-5. Luxury palace hotel.
+### Building Types
+_1. Starter riad upgrades_
+ * Window and bed repairs.
+ * Sealing fans for the rooms.
+ * New fountain.
+ * +2 additional rooms.
+ * Breakfast kitchen + Tables.
+ * Postcard stand at reception (additional income).
+ * Vending Machines (Coffee/Snacks).
 
-> Customization
-1. Additional room capacity.
-2. Traditional decor (colorful zellige, small fountains, carpets).
-3. Amenities (AC, Wi-Fi, pools).
-4. Courtyards, rooftops, hammams/sauna, restaurants, performance stage.
+_2. Hotel upgrades_
+ * Window and electrical grid repairs.
+ * Air conditioners for the rooms (electric bill applies).
+ * +4 Additional rooms.
+ * Small Coffee Shop.
+ * Small Gift shop (additional income).
+ * Hamam repairs.
+ * Vending Machines (Coffee/Snacks).
+
+_3. Bungalow motel_
+ * Door, window, electrical grid, and water system repairs.
+ * Air conditioners for the rooms (electric bill applies).
+ * +4 Additional bangalows.
+ * Swimming pool.
+ * Bangalow-sized gift shop (additional income).
+ * Vending Machines (Coffee/Snacks).
+ * Grill restaurant.
+ * Parking lot.
+
+_4. Luxury palace hotel_
+ * Window, electrical grid, and water system repairs.
+ * Central air conditioners for the entire building (electric bill applies).
+ * +6 Additional suits.
+ * Swimming pool.
+ * Tourist gift boutique (additional income).
+ * Hamam repairs.
+ * Classy restaurant.
+ * Coffee Shop.
+ * Parking lot.
 
 ## Reputation System
 The reputation system governs guest satisfaction through the Trelp App on the player's in-game smartphone. Each guest will leave a star rating after their stay at your establishment. The average of all reviews is your Trelp Score; this score directly affects the number of guests, how long they stay, and the pricing you can set.
