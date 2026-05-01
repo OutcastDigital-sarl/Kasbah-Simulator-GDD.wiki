@@ -21,29 +21,29 @@ At the same time, financial constraints, local regulations, and social relations
 While success is achieved by understanding and respecting these rules, making informed trade-offs, and adapting to the harsh desert environment rather than by following scripted solutions.
  
 ## Staff & Management
-
 * Hire cooks, cleaners, guides, and guards.
 * Train staff in new services and traditions.
 * Resolve conflicts and fatigue.
 * Nightly rates and seasonal pricing.
 * Supply chains (supplies, food, linens).
 
-Life Sim Elements
-Player living quarters.
-Relationships with locals.
-Exploration of the town and the surrounding desert landmarks.
-Optional photography and journaling 
-Expansion to multiple locations.
+## Life Sim Elements
+* Customizable player living quarters.
+* Relationships with the locals.
+* Exploration of the town and the surrounding desert landmarks.
+* Optional photography through the in-game smartphone.
 
-Systems:
-The game is built around interconnected systems that support immersive hospitality management and long-term progression. The Customization & Building System allows players to repair, upgrade, and expand Kasbahs using a modular approach, affecting room capacity, comfort, and amenities like swimming pools and hammams. The Hospitality System governs guest satisfaction through cleanliness, services, and food quality, directly influencing reviews, reputation, and income.
-A Guest System introduces procedurally generated visitors with unique needs, personalities, and stories that unfold. The Reputation System tracks the player’s standing across multiple axes, thought an online review website/app, unlocking new guest types, upgrades, and locations.
-Supporting these are the Staff Management System, which handles hiring, training, morale, and scheduling, and the Economy & Progression System, which controls pricing, expenses, expansion, and long-term growth across multiple properties. Together, these systems create a cohesive experience where operational decisions, and environmental awareness shape the success and identity of the player’s hospitality empire.
-Environmental Systems
-Day/night & temperature cycles.
-Sandstorms and heatwaves affecting travel and bookings.
-Seasonal tourism highs and lows.
- 
+# Game Systems
+
+The game is built around interconnected systems that support immersive hospitality management and long-term progression.
+
+## Player ENERGY System
+In place of a traditional Health Bar or Stamina Bar, the player has an Energy Bar used for both health and movement. The bar shrinks with usage and can be refilled by consuming food and drinks.
+The Player 
+
+## Hotel Customization System
+A customization and building system allows players to repair, upgrade, and expand kasbahs using a modular approach, affecting room capacity, comfort, and amenities like swimming pools and hammams.
+
 Building Types
 1. Small starter Kasbah.
 2. Small Inn.
@@ -56,6 +56,47 @@ Building Types
 2. Traditional decor (colorful zellige, small fountains, carpets).
 3. Amenities (AC, Wi-Fi, pools).
 4. Courtyards, rooftops, hammams/sauna, restaurants, performance stage.
+
+## Reputation System
+The reputation system governs guest satisfaction through the Trelp App on the player's in-game smartphone. Each guest will leave a star rating after their stay at your establishment. The average of all reviews is your Trelp Score; this score directly affects the number of guests, how long they stay, and the pricing you can set.
+
+### The Star Rating works as follows:
+* 1st Star: is based on cleanliness.
+* 2nd Star: is based on guest waiting time.
+* 3rd Star: is based on whether you have 40% of the upgrades.
+* 4th Star: is based on whether you have 80% of the upgrades.
+* 5th Star: is based on whether you have 100% of the upgrades.
+
+### Overall hotel Trelp Score works as follows:
+* 1st Star: +5% guest increase and price increase.
+* 2nd Star: +10% guest increase and price increase.
+* 3rd Star: +20% guest increase & +15% price increase.
+* 4th Star: +25% guest increase & +20% price increase.
+* 5th Star: +30% guest increase & +30% price increase.
+
+## Guest System
+A Guest System introduces procedurally generated visitors with unique needs, personalities, and stories that unfold. The Reputation System tracks the player’s standing across multiple axes, thought an online review website/app, unlocking new guest types, upgrades, and locations.
+
+Guest Types
+1. Backpackers.
+2. Local families.
+3. Artists and writers.
+4. Foreign tourist groups.
+5. Wealthy tourists.
+
+
+Supporting these are the Staff Management System, which handles hiring, training, morale, and scheduling, and the Economy & Progression System, which controls pricing, expenses, expansion, and long-term growth across multiple properties. 
+
+Money Management
+
+Together, these systems create a cohesive experience where operational decisions, and environmental awareness shape the success and identity of the player’s hospitality empire.
+
+Environmental Systems
+Day/night & temperature cycles.
+Sandstorms and heatwaves affecting travel and bookings.
+Seasonal tourism highs and lows.
+ 
+
  
 Staff Types
 1. Touristic guide
