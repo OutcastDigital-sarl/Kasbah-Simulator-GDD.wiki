@@ -121,7 +121,7 @@ The reputation system governs guest satisfaction through the Trelp App on the pl
 * 5th Star: +30% guest increase & +30% price increase.
 
 ## Guest System
-A Guest System introduces procedurally generated visitors with unique needs, personalities, and stories that unfold. The Reputation System tracks the player’s standing across multiple axes, thought an online review website/app, unlocking new guest types, upgrades, and locations.
+This system introduces procedurally generated visitors with unique needs, personalities, and stories that unfold. The Reputation System tracks the player’s standing across multiple axes, thought an online review website/app, unlocking new guest types, upgrades, and locations.
 
 Guest Types
 1. Backpackers.
