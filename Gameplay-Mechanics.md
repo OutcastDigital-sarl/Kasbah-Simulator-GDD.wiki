@@ -121,19 +121,94 @@ The reputation system governs guest satisfaction through the Trelp App on the pl
 * 5th Star: +30% guest increase & +30% price increase.
 
 ## Guest System
-This system introduces procedurally generated visitors with unique needs, personalities, and stories that unfold. The Reputation System tracks the player’s standing across multiple axes, thought an online review website/app, unlocking new guest types, upgrades, and locations.
+This system introduces procedurally generated visitors with unique needs, personalities, and unfolding quests. It is tied to the Reputation System, which tracks the player’s standing through the in-game Trelp review app, unlocking new guest types.
 
-Guest Types
-1. Backpackers.
-2. Local families.
-3. Artists and writers.
-4. Foreign tourist groups.
-5. Wealthy tourists.
+### Guest Types
+_1. Backpackers_
+ * Short stays.
+ * Low to no money.
+ * Can run away without paying.
+
+_2. Out-of-town families_
+ * Medium to long stays.
+ * Will do all available activities and spend money at the upgrade shops.
+ * Will leave the room(s) very dirty.
+
+_3. Artists and writers_
+ * Long stays.
+ * Will spend money at the upgrade shops and vending machines.
+ * Can run away without paying if not comfortable.
+
+_4. Foreign tourist groups_
+ * Short stays.
+ * Will do all available activities and spend money at the upgrade shops.
+ * Can leave the room(s) very dirty.
+
+_5. Wealthy tourists_
+ * Medium stays.
+ * Will do all available activities and spend money at the upgrade shops.
+ * Will leave the room(s) very dirty.
+ * Will pay any price for a fully upgraded property.
+
+## Staff Management System
+Supporting these are the Staff Management System, which handles hiring, training, and scheduling, and the Money Management System, which controls pricing, expenses, expansion, and long-term growth across multiple properties.
+
+### Generic Staff Types
+These types of staff can be integrated into all types of properties.
+**1. Receptionist**
+ * Automates the check-in and check-out processes for guests.
+ * Payment: 2000 MAD/Month.
+
+**2. Cleaner**
+ * Automates the cleaning of the rooms after guest check-out.
+ * Payment: 200 MAD/Room.
+
+**3. Porter**
+ * Automates the carrying of guests' luggage to the rooms.
+ * Payment: 100 MAD/Day
+
+**4. Security guard**
+ * Automates the capture of guests who leave without payment.
+ * Payment: 2500 MAD/Month
+
+### Upgrade Staff Types
+1. Breakfast Kitchen Cook
+ * Old lady who makes Moroccan breakfast food.
+ * Payment: 1000 MAD/Month
+
+2. Gift Shop Attendant
+ * A young man who manages that gift shop.
+ * Payment: 1500 MAD/Month
+
+3. Swimming Pool Cleaner
+ * A middle-aged man who cleans the swimming pool every day at night.
+ * Payment: 1500 MAD/Month
+
+4. Parking Lot Guard
+ * An old man who guards the vehicles in the parking lot day and night
+ * Payment: 1000 MAD/Month
+
+5. Coffee Shop Staff
+ * Coffee machine attendant
+ * Waiter
+ * Payment: 000 MAD/Month
+
+6. Hammam Staff
+ * Female Masseuse
+ * Male Masseuse
+ * Payment: 000 MAD/Month
+
+7. Restaurant Staff
+ * 2 Cooks
+ * 2 Waiters
+ * Payment: 000 MAD/Month
+
+### Guest Activities
+Touristic guide
+
+### Money Management
 
 
-Supporting these are the Staff Management System, which handles hiring, training, morale, and scheduling, and the Economy & Progression System, which controls pricing, expenses, expansion, and long-term growth across multiple properties. 
-
-Money Management
 
 Together, these systems create a cohesive experience where operational decisions, and environmental awareness shape the success and identity of the player’s hospitality empire.
 
@@ -141,19 +216,7 @@ Environmental Systems
 Day/night & temperature cycles.
 Sandstorms and heatwaves affecting travel and bookings.
 Seasonal tourism highs and lows.
- 
 
- 
-Staff Types
-1. Touristic guide
-2. Receptionist
-3. Cleaners
-4. Busboys
-5. Security guard
-Online Review Axes
-Comfort: Cleanliness, services.
-Authenticity: Cultural aesthetics.
-Prestige: Fame, price range and exclusivity. 
 
 In Kasbah Simulator, players interact with the world primarily through hands-on first-person actions, reinforcing immersion and ownership. They can physically clean and prepare rooms, arrange furniture, repair structures, cook meals, pour tea, and guide guests through the Kasbah. These tactile interactions make daily hospitality tasks feel personal rather than abstract menu management.
 Players also engage in social interactions through dialogue choices with guests, staff, villagers, suppliers, and local authorities. These conversations can unlock quests, negotiate prices, resolve conflicts, and shape the Kasbah’s reputation. Environmental interactions, such as managing water reserves, securing buildings during sandstorms, or adjusting services to extreme heat, require constant player attention. Together, physical, social, and environmental interactions allow players to directly influence their establishment’s atmosphere, reputation, and long-term success. 
