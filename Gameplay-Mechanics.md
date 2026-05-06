@@ -191,26 +191,53 @@ These types of staff can be integrated into all types of properties.
 5. Coffee Shop Staff
  * Coffee machine attendant
  * Waiter
- * Payment: 000 MAD/Month
+ * Payment: 1500 MAD/Month (each)
 
 6. Hammam Staff
  * Female Masseuse
  * Male Masseuse
- * Payment: 000 MAD/Month
+ * Payment: 2000 MAD/Month (each)
 
 7. Restaurant Staff
  * 2 Cooks
  * 2 Waiters
- * Payment: 000 MAD/Month
+ * Payment: 2500 MAD/Month (each)
 
 ### Guest Activities
-Touristic guide
+These activities are available at the Tourist Tours Agency for a price and for an additional income stream.
+1. Tourist Guide
+ * Price:
+ * Income: 
+
+2. Horse Tours
+ * Price:
+ * Income: 
+
+3. Camel Tours
+ * Price:
+ * Income: 
+
+4. Quad Bike Tours
+ * Price:
+ * Income: 
+
+5. Bivoics
+ * Price:
+ * Income: 
+
+6. Hot Air Balloon Tours
+ * Price:
+ * Income: 
 
 ### Money Management
+_**Cash:**_
+All in-game transactions are done in cash. The player must go to ATMs scattered across town to withdraw cash. If they use a different bank than their own, they will be charged a 6 MAD banking fee.
+Whenever the player passes out from low Energy or from being hit, they lose 50% to 100% of their cash.
 
+_**Bank**_
+Any money within the player's bank account is unusable until it is withdrawn from an ATM. Staff salaries and operational business costs
 
-
-Together, these systems create a cohesive experience where operational decisions, and environmental awareness shape the success and identity of the player’s hospitality empire.
+Together, these systems create a cohesive experience where operational decisions and environmental awareness shape the success and identity of the player’s hospitality empire.
 
 Environmental Systems
 Day/night & temperature cycles.
