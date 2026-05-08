@@ -8,6 +8,22 @@
 6. Earn reputation, money, and prestige within the community.
 7. Expand to new kasbahs and hotels.
 
+# Interactions
+
+In Kasbah Simulator, players interact with the world primarily through hands-on first-person actions, reinforcing immersion and ownership. 
+They can physically clean and prepare rooms, arrange furniture, repair structures, cook meals, pour tea, and guide guests through the Kasbah.
+These tactile interactions make daily hospitality tasks feel personal rather than abstract menu management.
+
+Players also engage in social interactions through limited dialogue choices with guests, staff, locals, and suppliers. These conversations can unlock quests, negotiate prices, resolve conflicts, and shape the Player's reputation. 
+
+Environmental interactions, such as managing water reserves, securing buildings during sandstorms, or adjusting services, require constant player attention. Together, physical, social, and environmental interactions allow players to directly influence their establishment’s atmosphere, reputation, and long-term success.
+
+## Hospitality Gameplay Examples
+* Room cleaning and preparation (spatial arrangement puzzle).
+* Cooking traditional meals (rhythm/recipe).
+* Tea pouring (precision/timing).
+* Managing staff scheduling, complaints, and requests (logic).
+
 # Rules
 
 In Kasbah Simulator, players operate within a set of clear but flexible rules that balance realism, strategy, and player freedom. 
@@ -229,26 +245,30 @@ These activities are available at the Tourist Tours Agency for a price and for a
  * Price:
  * Income: 
 
-### Money Management
-_**Cash:**_
+## Money Management
+_**Cash:**_:
 All in-game transactions are done in cash. The player must go to ATMs scattered across town to withdraw cash. If they use a different bank than their own, they will be charged a 6 MAD banking fee.
-Whenever the player passes out from low Energy or from being hit, they lose 50% to 100% of their cash.
+Whenever the player passes out from low Energy or from being hit, they lose 20% to 70% of their cash.
 
-_**Bank**_
-Any money within the player's bank account is unusable until it is withdrawn from an ATM. Staff salaries and operational business costs
+_**Bank**_:
+Any money within the player's bank account is unusable until it is withdrawn from an ATM. Staff salaries and operational business costs are directly taken from the player's bank account. 
 
+## Environmental Systems
+_**Day/night & Temperature Cycles**_
+
+1 in-game Hour = 1 IRL Minute | 1 in-game Day = 24 IRL Minutes
+
+Daytime length = 13 Minutes (6 AM to 8 PM) (Temperature between 25c to 30c)
+
+Night length = 11 Minutes (9 PM to 5 AM) (Temperature between 15c to 20c)
+
+Dawn = 1 Minute (5 AM to 6 AM) | Dusk = 2 Minute (7 PM to 9 PM)
+
+_**Sandstorms**_
+Sandstorms cloud the playable area in a thick, sand-colored fog and can affect guest travel and bookings.
+
+_**Seasonal tourism highs and lows**_
+During school vacations, the number of guests can double depending on the player's upgrades and Trelp Rating.
+
+# 
 Together, these systems create a cohesive experience where operational decisions and environmental awareness shape the success and identity of the player’s hospitality empire.
-
-Environmental Systems
-Day/night & temperature cycles.
-Sandstorms and heatwaves affecting travel and bookings.
-Seasonal tourism highs and lows.
-
-
-In Kasbah Simulator, players interact with the world primarily through hands-on first-person actions, reinforcing immersion and ownership. They can physically clean and prepare rooms, arrange furniture, repair structures, cook meals, pour tea, and guide guests through the Kasbah. These tactile interactions make daily hospitality tasks feel personal rather than abstract menu management.
-Players also engage in social interactions through dialogue choices with guests, staff, villagers, suppliers, and local authorities. These conversations can unlock quests, negotiate prices, resolve conflicts, and shape the Kasbah’s reputation. Environmental interactions, such as managing water reserves, securing buildings during sandstorms, or adjusting services to extreme heat, require constant player attention. Together, physical, social, and environmental interactions allow players to directly influence their establishment’s atmosphere, reputation, and long-term success. 
-Hospitality Gameplay
-Room cleaning and preparation (spatial arrangement puzzle).
-Cooking traditional meals (rhythm/recipe).
-Tea pouring (precision/timing).
-Managing staff scheduling, complaints and requests (logic).
