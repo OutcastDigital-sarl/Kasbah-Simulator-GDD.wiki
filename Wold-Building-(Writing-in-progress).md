@@ -17,7 +17,7 @@ His sickness had left him unable to tend the riad. What was once a flourishing b
 Following the funeral, you are contacted by your grandfather's notary. He has left you his beloved riad and entrusted you with reviving his legacy.
 
 ## The Main Story
-You arrive at the Akal bus station on a sunny Saturday. You haven't been here in years, so much has changed, and yet the town is still familiar.
+You arrive at the Akal bus station on a sunny Monday. You haven't been here in years, so much has changed, and yet the town is still familiar.
 
 Seeing the riad brings back so many childhood memories, but a sadness overtakes you when you see how dilapidated it has become.
 
@@ -31,27 +31,32 @@ Rachid offers you his condolences and tells you that he works at the local Commu
 
 He tells you to call him whenever you need anything, and leaves after a call from his dad.
 
+Afterwards, you received a call from an unknown number, it's you granfather's friend Hajj Moussa, he heard that you are reopening the riad and he offers to help you with some free furniture. He tells you to come by his workshop.
 
 
-## Plot/Quest Outline:
-1. Fresh out of the bus: Go to the riad.
-2. Clean Start: Clean up the riad.
+
+## Quest Outline:
+### 1. Fresh out of the bus: Go to the riad.
+### 2. Clean Start: Clean up the riad.
   1. Gather all the trash in the courtyard.
   2. Clean the rooms.
   3. Clean the rooftop.
   4. Hunt the rat in the courtyard.
-3. 
-4. 
-5. 
-6. 
-7. 
-8. 
-9. 
-10. 
+### 3. Go to Hajj Moussa's workshop.
+  1. Get all free available items
+     1. 5x Simple Wood Bedside Tables.
+     2. 2x Simple Wood Tables + 8x Chairs.
+### 4. 
+### 5. 
+### 6. 
+### 7. 
+### 8. 
+### 9. 
+### 10. 
 
 # Main Characters:
 1) Abdou (the cousin):
-Slim tall guy with a mustache wears a blue polo shirt and jeans with sandals.
+A slim, tall guy with a mustache wearing a blue polo shirt and jeans with sandals.
 
 2) Saaïd (the waiter)
 Bald short fat guy wears a black and white café waiter uniform.
