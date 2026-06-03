@@ -171,6 +171,7 @@ Supporting these are the Staff Management System, which handles hiring, training
 
 ### Generic Staff Types
 These types of staff can be integrated into all types of properties.
+
 **1. Receptionist**
  * Automates the check-in and check-out processes for guests.
  * Payment: 2000 MAD/Month.
